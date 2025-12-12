@@ -1,0 +1,10 @@
+.opencode/node_modules
+.opencode/opencode.db*
+.opencode/opencode.db-*
+*.lock
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+temp.txt
+~$*
